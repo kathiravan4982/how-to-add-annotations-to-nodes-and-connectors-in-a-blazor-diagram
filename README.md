@@ -1,7 +1,7 @@
 # How to Add Annotations to Nodes and Connectors in a Blazor Diagram
 
 ## Project Overview
-This sample demonstrates how to add annotations to nodes and connectors in the Syncfusion [Blazor Diagram](https://www.syncfusion.com/blazor-components/blazor-diagram) component. It shows how to align annotations using the `Offset`, `Margin`, `HorizontalAlignment` and `VerticalAlignment` properties, and how to customize their appearance using text wrapping and font styles.
+This sample demonstrates how to add annotations to nodes and connectors in the Syncfusion [Blazor Diagram](https://www.syncfusion.com/diagram-sdk/blazor-diagram) component. It shows how to align annotations using the `Offset`, `Margin`, `HorizontalAlignment` and `VerticalAlignment` properties, and how to customize their appearance using text wrapping and font styles.
 
 ## Features
 - Uses the Syncfusion Blazor `SfDiagramComponent` to display a flowchart made of nodes and connectors.
@@ -70,8 +70,8 @@ dotnet run
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- Official documentation: [Blazor Diagram annotations documentation](https://blazor.syncfusion.com/documentation/diagram/annotations/labels)
-- Online demo: [Blazor Diagram annotations demo](https://blazor.syncfusion.com/demos/diagramcomponent/annotations?theme=fluent)
+- Official documentation: [Blazor Diagram annotations documentation](https://help.syncfusion.com/diagram-sdk/blazor/annotations/labels)
+- Online demo: [Blazor Diagram annotations demo](https://blazor.syncfusion.com/demos/diagram/annotations)
 
 ## License
 
